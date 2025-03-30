@@ -12,7 +12,7 @@ There are some testing platforms interacting closely with OpenSat:
 
 :fire: *News* :fire:
 
-- [Mar 2025] Function "End2End TrafficGen Instances (Terrestrial)"
+- [Mar 2025] Functionality "End2End TrafficGen Instances (Terrestrial)" goes smoothly
 - [Mar 2025] All OpenSat CLI Commands are ready to go
 
 ----
